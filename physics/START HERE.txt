@@ -1,0 +1,17 @@
+PHYSICS HL PAST PAPER PRACTICE
+
+Double-click index.html to open the website in your browser.
+No installation or internet connection is needed. Keep all files in this folder together.
+
+450 questions across 9 physics topics. Use the topic buttons and Next question / Previous question buttons. Markschemes stay hidden until requested. Search, bookmarks, notes and completion tracking are included. Progress is stored in the browser on this computer.
+
+Files:
+index.html - open this to start
+style.css - website styling
+app.js - website controls
+data.js - all question metadata and answer mappings
+images/ - original question and markscheme artwork
+question-index.csv - supplied index of all questions
+validation.json - question coverage check
+
+Topic classifications follow the supplied index.

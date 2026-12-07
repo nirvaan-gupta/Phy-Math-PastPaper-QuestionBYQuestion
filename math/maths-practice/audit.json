@@ -1,0 +1,17 @@
+{
+  "index_questions": 281,
+  "total_questions": 332,
+  "additional_questions": 51,
+  "topics": 31,
+  "pdf_pages_checked": 1848,
+  "source_page_types": {
+    "question": 566,
+    "answer": 1282
+  },
+  "unique_question_pages": 426,
+  "unique_answer_pages": 956,
+  "missing_questions": 0,
+  "missing_answers": 0,
+  "unmapped_pages": 0,
+  "duplicate_page_images_verified": true
+}

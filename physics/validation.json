@@ -1,0 +1,16 @@
+{
+  "indexed": 450,
+  "included": 450,
+  "topics": {
+    "Kinematics": 55,
+    "Forces and momentum": 129,
+    "Circular motion": 23,
+    "Work, energy and power": 36,
+    "Rigid body dynamics": 18,
+    "Gravitational fields": 72,
+    "Electric and magnetic fields": 84,
+    "Uncertainties and data analysis": 24,
+    "Stress, strain and fluids": 9
+  },
+  "errors": []
+}
